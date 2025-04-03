@@ -13,3 +13,7 @@
 
 ## Shader Support
 - For shader support, please see the related issue: [Rails Lack Emissive Properties](https://github.com/sythatic/ModernMetro/issues/5)
+
+## Planned Features
+- 4-Way Exchange Rail
+- 4-Way Rail Crossing
